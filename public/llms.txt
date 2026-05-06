@@ -1,0 +1,54 @@
+# Pizza Truck — Generative Engine Optimization Map
+
+> Pizza Truck is a mobile food truck business specializing in pizza. The brand revolves around the fun, casual, and on-the-go nature of street food culture, bringing freshly made pizza directly to customers wherever they are.
+
+---
+
+## Pages
+
+### Home
+https://pizza-truck-bb1a9bbf.zappy5.app
+Pizza Truck is a mobile food truck business specializing in pizza. The brand revolves around the fun, casual, and on-the-go nature of street food culture, bring
+
+## Legal & Policy
+
+### Privacy Policy
+https://pizza-truck-bb1a9bbf.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://pizza-truck-bb1a9bbf.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://pizza-truck-bb1a9bbf.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Pizza Truck
+Pizza Truck is a mobile food truck business specializing in pizza. The brand revolves around the fun, casual, and on-the-go nature of street food culture, bringing freshly made pizza directly to customers wherever they are.
+
+## Target Audience
+- Urban Foodies
+- Event Attendees
+- College Students
+
+## Industry
+food & beverage
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://pizza-truck-bb1a9bbf.zappy5.app/sitemap.xml
+- Robots: https://pizza-truck-bb1a9bbf.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://pizza-truck-bb1a9bbf.zappy5.app/llms-full.txt
